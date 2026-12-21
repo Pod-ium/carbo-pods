@@ -64,7 +64,10 @@ the SD card and start it from [UF2 Loader](https://github.com/pelrun/uf2loader).
 - **Test builds for hardware** (`.github/workflows/pod-test.yml`): run by
   hand from the Actions tab on any branch; builds the pods for the chosen
   board and publishes them to the `test` pre-release as `podwriter-test.uf2`,
-  `podfiles-test.uf2`, `podtunes-test.uf2` and `SHA256SUMS-test.txt`. Locally:
+  `podfiles-test.uf2`, `podtunes-test.uf2` and `SHA256SUMS-test.txt`. The
+  libraries come from hydrogenium-pods at the `picopods_ref` input (empty =
+  default: the same-named branch when it exists, else the `PICOPODS_REF`
+  variable / `main`). Locally:
   `PICO_SDK_PATH=… tools/package_test.sh`.
 - **Which libraries.** CI and releases build against hydrogenium-pods
   `main`, or the ref in the repository variable `PICOPODS_REF` (set it to a
