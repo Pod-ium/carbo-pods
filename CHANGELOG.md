@@ -15,7 +15,10 @@ CHANGELOG of hydrogenium-pods.
   `tools/package_test.sh`): run by hand from the Actions tab on any branch to
   build the pods for a board and attach them to the `test` pre-release as
   `<pod>-test.uf2` (e.g. `podwriter-test.uf2`, `podfiles-test.uf2`), for
-  flashing and testing on hardware.
+  flashing and testing on hardware. New `picopods_ref` input picks the
+  hydrogenium-pods branch/tag/SHA to build the libraries from; empty keeps
+  the default (same-named branch when it exists, else the `PICOPODS_REF`
+  repository variable / `main`).
 
 ### Pods
 - **Pod Tunes 1.0.0** (new, `pods/podtunes`, `podtunes.uf2`): an 8-bit music
